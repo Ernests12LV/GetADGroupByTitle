@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "get-ad-group-by-title-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/getAdGroupByTitle/GetAdGroupByTitleWebPart.js",
+          "manifest": "./src/webparts/getAdGroupByTitle/GetAdGroupByTitleWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "GetAdGroupByTitleWebPartStrings": "lib/webparts/getAdGroupByTitle/loc/{locale}.js"
+  }
+}
